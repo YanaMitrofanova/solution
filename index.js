@@ -20,10 +20,10 @@ async function main(){
             const { value, timestamp } = cache.get(key);
       
             if (now - timestamp < ttl) {
-              return value; // возвращаем кэш
+              return value; 
             }
       
-            cache.delete(key); // устарело
+            cache.delete(key); 
           }
       
           const result = fn.apply(this, args);
